@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wealth Forge Pro | 超リアルな投資シミュレーションゲーム</title>
+  <style>
+    :root {
+      --primary: #0056b3;
+      --primary-light: #007bff;
+      --primary-lighter: #e3f2fd;
+      --accent: #ff6b35;
+      --dark: #212529;
+      --light: #f8f9fa;
+      --gray: #6c757d;
+      --border: #dee2e6;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+      background-color: #ffffff;
+      color: #212529;
+      line-height: 1.6;
+    }
+    header {
+      background: 
+        linear-gradient(135deg, rgba(227, 242, 253, 0.9), rgba(187, 222, 251, 0.9)),
+        url('image.jpg') center/cover no-repeat;
+      background-size: cover;
+      background-position: center;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      min-height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 86, 179, 0.15);
+      z-index: 1;
+    }
+    header > * {
+      position: relative;
+      z-index: 2;
+    }
+    header h1 {
+      font-size: 2.6rem;
+      margin: 0 0 0.6rem 0;
+      color: var(--primary);
+      font-weight: 700;
+      text-shadow: 0 1px 3px rgba(255,255,255,0.8);
+    }
+    header p {
+      font-size: 1.15rem;
+      max-width: 700px;
+      margin: 0 auto 1.2rem;
+      color: var(--dark);
+      background: rgba(255,255,255,0.9);
+      padding: 0.4rem 1rem;
+      border-radius: 6px;
+      backdrop-filter: blur(5px);
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,86,179,0.3);
+    }
+    .btn:hover {
+      background-color: #004080;
+      transform: translateY(-2px);
+      transition: all 0.3s ease;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    .section {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+    }
+    .section h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #e0e0e0;
+      padding-bottom: 0.4rem;
+    }
+    p {
+      margin-bottom: 0.8rem;
+      font-size: 0.95rem;
+    }
+    ul {
+      margin: 0.5rem 0 1rem 1.5rem;
+      font-size: 0.95rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    .highlight {
+      color: #ff6b35;
+      font-weight: 600;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    table th,
+    table td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.8rem;
+      text-align: left;
+    }
+    table th {
+      background: #e3f2fd;
+      color: var(--primary);
+    }
+    table tr:nth-child(even) {
+      background: #f8fdff;
+    }
+    .note-box {
+      background: #e8f5ff;
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin: 1rem 0;
+      border-left: 4px solid var(--primary-light);
+      font-size: 0.95rem;
+    }
+    .footer-link {
+      display: inline-block;
+      margin: 0 0.4rem 0 0.4rem;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wealth Forge Pro</h1>
+    <p>超本格！
+        投資シミュレーションゲーム</p>
+    <p class="note-box">
+      友だち同士で競い合う、<span class="highlight">株式取引・企業買収・ポートフォリオ管理</span>のゲームです。
+    </p>
+    <a href="https://example.com/investgame/play" class="btn">ゲーム本体へ</a>
+  </header>
+
+  <div class="container">
+
+    <!-- 概要 --！>
+    <section class="section">
+      <h2>概要</h2>
+      <p>
+        <span class="highlight">株式取引・企業買収・ポートフォリオ管理</span>が1つになった、超超超リアル株シミュレーションゲームです。
+      </p>
+      <p>
+        <span class="highlight">自分たち一人ひとりが会社を作り、自社の株を持てる</span>のがこのゲームの醍醐味！<br>
+        プレイヤー同士の会社株を買い合いながら競うことができます。
+      </p>
+      <ul>
+        <li>自分は初期<mark class="highlight">100万円</mark>＋自社株を持ち、全プレイヤーと同時に取引</li>
+        <li>誰かが買った・売った・ニュースが出たとき、みんなの株価（自社株も含む）がリアルタイムで動く</li>
+        <li>株数・株価・ニュース・ランキングは全プレーヤーで共有され、互いの戦略を確認しながら遊べる</li>
+      </ul>
+      <p>画面操作はシンプルなので、すぐ遊ぶことができます！。</p>
+    </section>
+
+    <!-- モード -->
+    <section class="section">
+      <h2>モード</h2>
+      <table>
+        <tr>
+          <th>モード</th>
+          <th>できること・雰囲気</th>
+        </tr>
+        <tr>
+          <td>初心者モード</td>
+          <td>成行で株式を買う・売る＋自社株管理の基本を学ぶ</td>
+        </tr>
+        <tr>
+          <td>経験者モード</td>
+          <td>空売り・信用買い（最大3倍）＋自社株の戦略を試す</td>
+        </tr>
+        <tr>
+          <td>エグゼクティブモード</td>
+          <td>IR公開・ポイズンピル・企業買収＋自社防衛戦略でクラスM&Aバトル</td>
+        </tr>
+      </table>
+      <p>クラスの仲間たちと、同じモードか、混在モードかを選んで、それぞれの戦略を楽しめます。
+        <br>
+        <br>成行…現在の株価で株数を指定して今すぐに株を買う方法
+        <br>空売り…今はない株を証券会社から借りてその株を売って、後で買って返す方法（難しいのでわからない人は検索！）
+        <br>信用買い…証券会社からお金を借りて株を買ういわゆる借金をして株を買う方法
+        <br>ポイズンピル…自分が不利益にさせてくる株主以外にだけ有利な権利を与える（不利益を阻止！）
+        <br>IR公開・M&Aバトル…長くなるので省略
+      </p>
+    </section>
+
+    <!-- ルールのポイント -->
+    <section class="section">
+      <h2>ゲームルールのポイント</h2>
+      <ul>
+        <li><span class="highlight">株価更新</span>：5秒ごとに、クラスみんなで共有されるリアルタイム株価（自社株も含む）</li>
+        <li><span class="highlight">変動要素</span>：ランダム（±2%）＋需要（±3%）＋ニュース（±5%）</li>
+        <li><span class="highlight">最低株価</span>：1円（下限）</li>
+        <li><span class="highlight">買収ルール</span>：51%保有で友だちの会社を買収、ポイズンピル発動で必要な株数が2倍</li>
+      </ul>
+      <p>ルールはシンプルだけど、ニュースやみんなの株の売買が重なると、大きく価格が動くため、楽しみながら学べます。</p>
+    </section>
+
+    <!-- 主要画面 -->
+    <section class="section">
+      <h2>主な画面</h2>
+      <ul>
+        <li><strong>マーケット画面（市場）</strong>：株価チャートと注文入力（自社株も含む相場画面）</li>
+        <li><strong>ポートフォリオ画面（管理）</strong>：自分の保有株＋自社株の評価損益</li>
+        <li><strong>ランキング画面（順位）</strong>：クラス内での資産＋自社株価値ランキング</li>
+        <li><strong>企業・買収画面（メイン）</strong>：自社情報設定＋友だちの会社買収・防衛</li>
+      </ul>
+      <p>操作はボタンと入力欄が中心なので、スマホでもパソコンでも、使いやすいようになっています。</p>
+    </section>
+
+    <!-- 初期企業と活用イメージ -->
+    <section class="section">
+      <h2>初期企業と遊び方イメージ</h2>
+      <table>
+        <tr>
+          <th>銘柄コード（例）</th>
+          <th>初期株価（例）</th>
+        </tr>
+        <tr>
+          <td>TYT（トヨタ自動車）</td>
+          <td>3,000円</td>
+        </tr>
+        <tr>
+          <td>SNY（ソニーグループ）</td>
+          <td>2,500円</td>
+        </tr>
+        <tr>
+          <td>SBK（ソフトバンク）</td>
+          <td>1,800円</td>
+        </tr>
+        <tr>
+          <td>NTD（任天堂）</td>
+          <td>8,000円</td>
+        </tr>
+      </table>
+      <p>
+        プレイヤー同士での競い方（例）
+        <ul>
+          <li>自社株＋個人資産で個人ランキング</li>
+          <li>短期勝負（15～20分）を何回か続けて、ルールやモードを変えてみる</li>
+        </ul>
+      </p>
+    </section>
+
+  </div>
+
+  <footer style="text-align: center; padding: 2rem 1rem; background: #f5f7fb; border-top: 1px solid var(--border); color: var(--gray);">
+    <p>ゲームを開始するには以下をクリック！</p>
+    <p><a href="https://example.com/wealth-forge-pro/play" class="footer-link">ゲーム本体へ（ここをクリック）</a></p>
+    &copy; 2026 Wealth Forge Pro | 超リアルな投資シミュレーションゲーム<
+    <br>制作・協力：堀越　齋藤
+  </footer>
+</body>
+</html>
